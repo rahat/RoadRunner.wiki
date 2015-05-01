@@ -1,0 +1,1 @@
+http://fitnowtraining.com/2012/01/formula-for-calories-burned/
